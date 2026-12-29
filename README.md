@@ -1,8 +1,9 @@
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 # 🌐 OpenBSD KDE Desktop Suite
 
 > **Modern, Clean, Professional KDE Plasma on OpenBSD 7.8**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![OpenBSD](https://img.shields.io/badge/OpenBSD-7.8-fuchsia.svg)](https://www.openbsd.org)
 [![KDE](https://img.shields.io/badge/KDE-Plasma%206-blue.svg)](https://kde.org)
 [![Shell](https://img.shields.io/badge/Shell-ksh-444444.svg)](https://man.openbsd.org/ksh)
@@ -316,7 +317,7 @@ Contributions welcome! Areas for improvement:
 
 ## 📄 License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MITNC-1.1 (MIT + No Capture)** license - see the [LICENSE](LICENSE) file for details.
 
 **TL;DR:** Use it, modify it, share it. Just don't hold us liable.
 
